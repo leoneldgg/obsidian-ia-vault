@@ -1,0 +1,207 @@
+{
+  "main": {
+    "id": "a9cd0eb73f11a3f3",
+    "type": "split",
+    "children": [
+      {
+        "id": "154e50843256fa56",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6d3c1b9204d265cf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Inteligencia artificial - Introduccion/Algoritmos de búsqueda.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Algoritmos de búsqueda"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "f3d0f66a72e122fe",
+    "type": "split",
+    "children": [
+      {
+        "id": "334aff0b67367464",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4ddeab8e3f9d0ff3",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "aa8bc0890e15d2cf",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "e2eb10fd7b3b5ae4",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "2a1c7dc2d37f64e9",
+    "type": "split",
+    "children": [
+      {
+        "id": "86496c88e6729e58",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fbb94b51d35b9cf2",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Inteligencia artificial - Introduccion/Algoritmos de busqueda.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Algoritmos de busqueda"
+            }
+          },
+          {
+            "id": "6408622365941007",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Inteligencia artificial - Introduccion/Algoritmos de busqueda.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Algoritmos de busqueda"
+            }
+          },
+          {
+            "id": "44ddf1085ee433f1",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "f9e402891e173bce",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "bf3c61cae69b73b2",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Inteligencia artificial - Introduccion/Algoritmos de busqueda.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Algoritmos de busqueda"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "6d3c1b9204d265cf",
+  "lastOpenFiles": [
+    "Inteligencia artificial - Introduccion/images/bfs.gif",
+    "Inteligencia artificial - Introduccion/images/Unconfirmed 99365.crdownload",
+    "Inteligencia artificial - Introduccion/images/DFS.gif",
+    "Inteligencia artificial - Introduccion/Algoritmos de búsqueda.md",
+    "Inteligencia artificial - Introduccion/images/dfs/Pasted image 20260215162752.png",
+    "Inteligencia artificial - Introduccion/images/dfs/Pasted image 20260215162624.png",
+    "Inteligencia artificial - Introduccion/images/dfs/Pasted image 20260214000807.png",
+    "Inteligencia artificial - Introduccion/images/dfs/Pasted image 20260213202001.png",
+    "Inteligencia artificial - Introduccion/images/dfs/Pasted image 20260213201831.png",
+    "Inteligencia artificial - Introduccion/images/dfs/Pasted image 20260213201521.png",
+    "Inteligencia artificial - Introduccion/images/dfs/Pasted image 20260213201641.png",
+    "Inteligencia artificial - Introduccion/images/dfs/Pasted image 20260213201407.png",
+    "Inteligencia artificial - Introduccion/images/dfs/Pasted image 20260214000654.png",
+    "Inteligencia artificial - Introduccion/images/dfs",
+    "Inteligencia artificial - Introduccion/images/Unconfirmed 268431.crdownload",
+    "Inteligencia artificial - Introduccion/images",
+    "Inteligencia artificial - Introduccion",
+    "Welcome.md"
+  ]
+}
